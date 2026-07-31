@@ -1,5 +1,6 @@
+<img src = "https://i.pinimg.com/1200x/d3/bc/43/d3bc431dd296315bef94c7ab1cbc3c42.jpg">
 <h1 align="center">Hi 👋, I'm hilmi</h1>
-<h3 align="center">ordinary guy</h3>
+<h3 align="center">literally me</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Build+Stuff" alt="Typing SVG" />
