@@ -10,7 +10,7 @@
 
 ### About Me
 
-- I'm a **System Engineer** (gayamu reng)
+- I'm a **something that end with Engineer**
 - I work across low-level and high-level languages — from **C/C++** to **Python** and **Java** ygy
 - I also dabble in web technologies using **JavaScript** and **Flask** (over engineered ai slop)
 - Always learning, always optimizing baka niat
