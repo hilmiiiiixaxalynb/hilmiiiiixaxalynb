@@ -1,0 +1,35 @@
+name: Update README stats
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # tiap hari jam 07:00 WIB
+  workflow_dispatch:        # bisa dijalanin manual dari tab Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate stats
+        env:
+          GH_USER: hilmiiiiixaxalynb
+          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+          CF_HANDLE: ${{ vars.CF_HANDLE }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKA_RANGE: all_time
+        run: python scripts/update_readme.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "chore: update readme stats" && git push)
