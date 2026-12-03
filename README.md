@@ -2,7 +2,7 @@
   <img src="https://i.pinimg.com/1200x/d3/bc/43/d3bc431dd296315bef94c7ab1cbc3c42.jpg" alt="banner" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Hilmi</h1>
+<h1 align="center">Hi, I'm Hilmi</h1>
 <h3 align="center">literally me</h3>
 
 <p align="center">
@@ -15,18 +15,18 @@
 
 ---
 
-## 🧑‍💻 About Me
+## gwe
 
-- 🛠️ I'm a **something that ends with Engineer**
-- ⚙️ I work across low-level and high-level languages — from **C/C++** to **Python** and **Java** ygy
-- 🌐 I also dabble in web stuff with **JavaScript**, **PHP/Laravel**, and **Flask** (over engineered ai slop)
-- 🏆 Grinding **competitive programming** on Codeforces, one WA at a time
-- 📈 Always learning, always optimizing baka niat
-- ⚡ Fun fact: facts that fun!
+- I'm a **something that ends with Engineer**
+- I work across low-level and high-level languages — from **C/C++** to **Python** and **Java** ygy
+- I also dabble in web stuff with **JavaScript**, **PHP/Laravel**, and **Flask** (over engineered ai slop)
+- Grinding **competitive programming** on Codeforces, one WA at a time
+- Always learning, always optimizing baka niat
+- Fun fact: facts that fun!
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -56,7 +56,7 @@
 
 ---
 
-## 🏆 Competitive Programming
+## Trying cp
 
 <p align="left">
   <a href="https://codeforces.com/profile/CODEFORCES_HANDLE" target="_blank">
@@ -74,7 +74,7 @@ Loading... (nunggu GitHub Action jalan)
 
 ---
 
-## 📊 GitHub Stats
+## GH Stats
 
 <!--GH:START-->
 ```text
@@ -84,7 +84,7 @@ Loading... (nunggu GitHub Action jalan)
 
 ---
 
-## ⏱️ WakaTime
+## WakaTime
 
 <!--WAKA:START-->
 ```text
@@ -94,7 +94,7 @@ Loading... (nunggu GitHub Action jalan)
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
 <p align="left">
   <a href="mailto:hilmimuthi02@gmail.com" target="_blank">
